@@ -15,7 +15,7 @@ dotenv.config();
 const app = express();
 
 app.use(cors({
-  origin: "https://employee-management-1-kf5b.onrender.com/",
+  origin: "https://employee-management-1-kf5b.onrender.com",
 }));
 app.use(express.json());
 
