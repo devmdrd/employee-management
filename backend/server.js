@@ -15,7 +15,7 @@ dotenv.config();
 const app = express();
 
 app.use(cors({
-  origin: "http://localhost:5173",
+  origin: "https://employee-management-1-kf5b.onrender.com/",
 }));
 app.use(express.json());
 
